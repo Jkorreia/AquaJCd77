@@ -1,0 +1,12 @@
+*.iso
+*.sfs
+*.squashfs
+*.qcow2
+*.img
+*.log
+*.ppm
+rootfs/
+plasma-work/
+*-work/
+provas*/
+__pycache__/
