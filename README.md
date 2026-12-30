@@ -9,7 +9,7 @@ juntos as builds Aqua.
 > e as regras atuais à revisão dos dois, para a primeira build comum nascer
 > de código que ambos veem — não de uma ISO entregue já feita.
 
-![Ícone AquaJCd77](assets/icone-aquajcd77.webp)
+![Ícone Aqua](assets/icone-aqua.webp)
 
 ## O que está aqui
 
@@ -19,7 +19,7 @@ juntos as builds Aqua.
 | `receitas/arch-gnome/` | Scripts de edição do rootfs da build Arch + GNOME mais recente |
 | `receitas/arch-plasma/` | Scripts de edição do rootfs da build Arch + Plasma mais recente |
 | `receitas/comum/` | Utilitários partilhados do processo de rebuild |
-| `assets/` | Ícone AquaJCd77 aprovado, login simples aprovado, logo moderno e os 12 wallpapers atuais |
+| `assets/` | Ícone só «Aqua» (regra de 2026-12-29, todas as releases), login simples só «Aqua», logo moderno e os 12 wallpapers atuais |
 
 ## O que **não** está aqui (de propósito)
 
@@ -55,7 +55,7 @@ local (`AQUA_ISO_WORK`), e a lista de pacotes não está fechada num manifesto
 ## Regras atuais das builds
 
 pt-PT (língua, teclado e menus) desde o primeiro arranque; login que para
-para iniciar sessão, com imagem simples e ícone definido, e wallpaper de
+para iniciar sessão, só «Aqua», com imagem simples e ícone definido, e wallpaper de
 ambiente diferente; dock de vidro estilo macOS com zoom, programas fixados
 e botão Mostrar Aplicações; botões semáforo que fecham e arrastam; nas
 variantes Arch, Octopi original + Notifier, sudo a funcionar, multilib/AUR

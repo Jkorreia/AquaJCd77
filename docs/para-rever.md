@@ -14,14 +14,16 @@ Perguntas concretas para a primeira revisão a dois:
 4. **Skel/configuração**: árvore versionada única com variantes por
    desktop, ou skel por build?
 5. **Assets**: ícone/login/wallpapers atuais servem para a comum, ou
-   redesenhar já com assinatura dos dois? (Enquanto não há build comum, o
-   Daniel notou que o justo é ícone só do José ou só Aqua — a assinatura
-   conjunta discute-se quando a build comum existir.)
+   redesenhar já com assinatura dos dois? (Atualização 2026-12-29: o José
+   adotou ícone só «Aqua» para todas as releases e login só «Aqua» — a
+   sugestão do Daniel de só Aqua enquanto não houver build comum ficou
+   assim adotada; assinatura conjunta discute-se quando a build comum
+   existir.)
 6. **Licença** do repo e dos assets — por decidir pelos dois.
 7. **Gate de prova**: o checklist QEMU + hardware em
    `como-se-constroi.md` chega, ou acrescentar testes automáticos
    (boot smoke test, verificação de capabilities/permissões no squashfs)?
 
-Nada aqui está decidido além do nome/ícone e das regras em
+Nada aqui está decidido além do nome, do ícone só «Aqua» e das regras em
 `estado-e-regras.md`. Editar este ficheiro com as decisões à medida que
 forem tomadas.

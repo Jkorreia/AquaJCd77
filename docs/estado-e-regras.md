@@ -1,19 +1,23 @@
-# Estado e regras (2026-12-29)
+# Estado e regras (2026-12-30)
 
 ## Linhas
 
 - **AquaJC** — linha própria do José. Builds atuais: Arch + GNOME,
   Arch + Plasma completo e openSUSE Tumbleweed + GNOME (AquaJC SUSE),
   além de variantes experimentais/leves fora do âmbito comum.
-- **AquaJCd77** — projeto comum José + Daniel. Nome e ícone definidos e
-  aprovados pelo José em 2026-12-27; **build comum ainda não existe**.
+- **AquaJCd77** — projeto comum José + Daniel. Nome definido em
+  2026-12-27; **build comum ainda não existe**.
   Este repo é o passo para ela existir com código revisto pelos dois.
 
 ## Identidade aprovada
 
-- Ícone AquaJCd77: `assets/icone-aquajcd77.webp` (aprovado 2026-12-27).
-- Login simples, cor simples, com o ícone definido:
-  `assets/login-aquajcd77-simples.webp` (aprovado 2026-12-27).
+- Ícone só «Aqua» (sem JC): `assets/icone-aqua.webp` — regra do José de
+  2026-12-29 para todas as releases, substituindo os ícones AquaJC/AquaJCd77
+  nas releases. Os nomes das linhas AquaJC/AquaJCd77 não mudam.
+- Login simples, cor simples, só «Aqua» (2026-12-29), fundo anterior;
+  fundo novo só no wallpaper. Na versão GNOME, emblema GNOME original e
+  «GNOME» no canto superior esquerdo; no SUSE (openSUSE Tumbleweed, não
+  Arch) sem ícone no canto.
 - Logo moderno (conceito da direita): `assets/logo-aqua-moderno.webp`.
 - 12 wallpapers atuais em `assets/wallpapers/`; evitar muitos tons
   vermelhos — o tema é Aqua. Wallpapers originais da Apple nunca entram
